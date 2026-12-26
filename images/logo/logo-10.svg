@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 339.07">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-7 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-2 {
+        font-size: 55.17px;
+        letter-spacing: .22em;
+      }
+
+      .cls-2, .cls-3 {
+        font-family: Inter-Regular, Inter;
+      }
+
+      .cls-8 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-3 {
+        font-size: 126.9px;
+      }
+
+      .cls-9 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-10 {
+        letter-spacing: -.03em;
+      }
+    </style>
+  </defs>
+  <text class="cls-3" transform="translate(331.45 173.59)"><tspan class="cls-8" x="0" y="0">NI</tspan><tspan class="cls-4" x="126.02" y="0">N</tspan><tspan class="cls-6" x="218.89" y="0">E</tspan><tspan class="cls-5" x="288.44" y="0">T</tspan><tspan class="cls-10" x="362.17" y="0">EE</tspan><tspan class="cls-7" x="507.61" y="0">N</tspan></text>
+  <text class="cls-2" transform="translate(476.1 261.51)"><tspan x="0" y="0">3D TEAM</tspan></text>
+  <g>
+    <path class="cls-1" d="M187.6,85.92l-48.99,85.82,48.93,85.53h6.47l48.98-85.49-48.94-85.86h-6.45ZM195.68,221.41h-9.28v-99.63h9.28v99.63Z"/>
+    <path class="cls-1" d="M280.92,61.38H101.16l-20.33,20.33v179.76l20.33,20.33h179.76l20.33-20.33V81.71l-20.33-20.33ZM285.99,221.66h-14.57l-23.1-40.53-48.94,85.41h-17.22l-48.89-85.46-23.16,40.58h-14.01v-9.28h8.63l23.2-40.64-23.13-40.43h-8.7v-9.28h14.08l23.09,40.36,48.95-85.75h17.23l48.9,85.8,23.15-40.41h14.5v9.28h-9.12l-23.2,40.48,23.14,40.6h9.18v9.28Z"/>
+  </g>
+  <line class="cls-9" x1="381.4" y1="241.48" x2="443.63" y2="241.48"/>
+  <line class="cls-9" x1="825.9" y1="241.48" x2="888.83" y2="241.48"/>
+</svg>

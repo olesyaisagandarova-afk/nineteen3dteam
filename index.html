@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+ <meta name="theme-color" content="#23201f" />
+  <title>NINETEEN 3D TEAM — Студия интерьерной 3D визуализации</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-locked" data-theme="day" data-nav="home" data-status="01 / Зона дивана" data-manual-reveal="true">
+
+  <!-- ======= ПАНОРАМНЫЙ ФОН (D:\OPULENTIFER\xix-website\images\background\main1.jpeg) ======= -->
+  <div class="panorama-stage" aria-hidden="true">
+    <img id="panorama-img" src="images/background/main1.jpeg" alt="" />
+  </div>
+  <div class="lighting-tint" aria-hidden="true"></div>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="vignette-layer" aria-hidden="true"></div>
+  <div class="grain-layer" aria-hidden="true"></div>
+
+  <!-- ======= ПРЕЛОАДЕР ======= -->
+  <div id="preloader" class="preloader" role="dialog" aria-modal="true" aria-label="Загрузка студии">
+    <div class="preloader-logo">
+      <div class="logo-slot"></div>
+    </div>
+
+    <div class="preloader-progress-wrap">
+      <div class="preloader-track"><div id="preloader-bar" class="preloader-bar"></div></div>
+      <div id="preloader-percent" class="preloader-percent">00%</div>
+    </div>
+
+    <div class="preloader-actions">
+      <button id="enter-sound-btn" class="btn-enter" type="button">
+        <span class="eq-dot"></span>
+        <span>Войти со звуком</span>
+      </button>
+      <button id="enter-silent-btn" class="btn-silent" type="button">Продолжить без звука</button>
+    </div>
+
+    <div class="preloader-hint">Интерьерное пространство · Рекомендуем наушники</div>
+  </div>
+
+  <!-- ======= ОБЩАЯ ШАПКА (подставляется из js/shared.js) ======= -->
+  <div id="shared-header"></div>
+
+  <!-- ======= ШКАЛА ПРОГРЕССА СКРОЛЛА ======= -->
+  <aside class="scroll-rail" aria-hidden="true">
+    <div id="scroll-num" class="scroll-rail-num">00</div>
+    <div class="scroll-rail-track"><div id="scroll-fill" class="scroll-rail-fill"></div></div>
+    <div class="scroll-rail-num">100</div>
+  </aside>
+
+  <!-- ======= НИЖНИЙ ДОК (Дневное / Закатное — макеты 001–005) ======= -->
+  <div class="control-dock" role="toolbar" aria-label="Режим освещения">
+  <button class="dock-btn is-active" data-theme-set="day" type="button" aria-label="Дневное освещение" data-cursor="СВЕТ">
+    <span class="swatch swatch-day"></span>
+    <span class="dock-label">Дневное</span>
+  </button>
+  <button class="dock-btn" data-theme-set="twilight" type="button" aria-label="Закатное освещение" data-cursor="СВЕТ">
+    <span class="swatch swatch-twilight"></span>
+    <span class="dock-label">Закатное</span>
+  </button>
+</div>
+
+  <!-- ======= ОСНОВНОЙ КОНТЕНТ (5 СЕКЦИЙ ПО ТЗ) ======= -->
+  <main class="main-flow">
+
+    <!-- 01 ГЛАВНАЯ (макет 001.jpg) -->
+    <section id="hero" class="section hero">
+      <div class="hero-top">
+        <div class="eyebrow eyebrow-framed">3DS MAX · CORONA RENDERER · AI TOOLS</div>
+        <h1 class="hero-title">
+          <span class="hero-word-light">Интерьеры,</span>
+          <span class="hero-word-mid">которые</span>
+          <span class="hero-word-bold">погружают в<br />реальность</span>
+        </h1>
+        <p class="hero-lead">
+          Студия интерьерной 3D визуализации<br />
+          <strong>NINETEEN 3D TEAM.</strong>
+        </p>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scroll-cue">
+          <div class="scroll-mouse"></div>
+          <span>Листай вниз · камера следует за скроллом</span>
+        </div>
+        <!-- <div class="hero-hint-drag">Зажми и тяни фон</div> -->
+      </div>
+    </section>
+
+    <!-- 02 ПОДХОД СТУДИИ (макет 002.jpg — вариант 04 «Карточка + выноска») -->
+    <section id="philosophy" class="section">
+      <div class="split-grid">
+        <div class="split-left reveal">
+          <div class="eyebrow">02 / Творчество без технических загвоздок.</div>
+          <h2 class="display-heading philosophy-heading">
+            Рендеры, которые передают
+            <strong class="philosophy-bold">замысел дизайнера</strong>
+            <span class="philosophy-underline">в точности</span>
+            и даже лучше.
+          </h2>
+        </div>
+
+        <div class="split-right philosophy-right reveal">
+          <!-- Верхняя карточка-выноска -->
+          <div class="philosophy-quote-card">
+            <span class="philosophy-quote-mark" aria-hidden="true">“</span>
+            <p class="philosophy-quote-text">
+              Наша общая цель — передать атмосферу интерьера ещё до начала ремонта. Световые акценты, детали и материалы раскрывают авторский замысел, а прозрачный процесс с понятными этапами согласования позволяет полностью сосредоточиться на результате, не отвлекаясь на технические нюансы.
+            </p>
+          </div>
+
+          <!-- 4 отдельные мини-карточки с новыми иконками -->
+          <div class="approach-icons-row philosophy-mini-grid">
+            <div class="approach-item philosophy-mini-card">
+              <div class="approach-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 6H23V22H14M9 22H5V6"/>
+                  <path d="M14 6V13"/>
+                  <path d="M9 22V17A5 5 0 0 1 14 22"/>
+                  <path d="M5 3H23" stroke="var(--accent)"/>
+                  <path d="M5 1.8V4.2M23 1.8V4.2" stroke="var(--accent)"/>
+                </svg>
+              </div>
+              <span class="approach-label">свободно читаем чертежи</span>
+            </div>
+
+            <div class="approach-item philosophy-mini-card">
+              <div class="approach-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 14V9.5A2.5 2.5 0 0 1 10.5 7H17.5A2.5 2.5 0 0 1 20 9.5V14"/>
+                  <path d="M6.5 12.5V17.5H21.5V12.5"/>
+                  <path d="M9.5 17.5V20M18.5 17.5V20"/>
+                  <path d="M4 23.5H24" stroke="var(--accent)"/>
+                  <path d="M6 21.8L4 23.5L6 25.2M22 21.8L24 23.5L22 25.2" stroke="var(--accent)"/>
+                </svg>
+              </div>
+              <span class="approach-label">разбираемся в эргономике</span>
+            </div>
+
+            <div class="approach-item philosophy-mini-card">
+              <div class="approach-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="6" width="20" height="16" rx="4"/>
+                  <path d="M9 18L11.5 10L14 18M9.9 15.5H13.1"/>
+                  <path d="M17.8 10V18"/>
+                  <path d="M22.5 3.5L23.2 5.3L25 6L23.2 6.7L22.5 8.5L21.8 6.7L20 6L21.8 5.3L22.5 3.5Z" fill="var(--accent)" stroke="none"/>
+                </svg>
+              </div>
+              <span class="approach-label">дружим с ИИ</span>
+            </div>
+
+            <div class="approach-item philosophy-mini-card">
+              <div class="approach-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4.5" y="6.5" width="19" height="17" rx="3"/>
+                  <path d="M9.5 4V8.5M18.5 4V8.5M4.5 11.5H23.5"/>
+                  <path d="M10.5 17.5L13 20L18 14.8" stroke="var(--accent)" stroke-width="1.8"/>
+                </svg>
+              </div>
+              <span class="approach-label">не срываем сроки</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- 03 УСЛУГИ (макет 003.jpg — прямые переходы на страницы услуг) -->
+<section id="services" class="section">
+  <div class="section-head-row reveal">
+    <div>
+      <div class="eyebrow">03 / Основные направления</div>
+      <h2 class="display-heading">Услуги</h2>
+    </div>
+
+  </div>
+
+      <div class="cards-grid-two">
+        <a href="service-viz.html" class="service-card reveal" data-cursor="ПОДРОБНЕЕ">
+          <div>
+            <div class="card-num">01 / Основной пакет</div>
+            <h3 class="card-title">Интерьерная визуализация</h3>
+            <p class="card-desc">
+              Фотореалистичные 3D-рендеры жилых и коммерческих пространств с проработкой материалов, световых сценариев и мебели по вашему ТЗ и чертежам.
+            </p>
+          </div>
+          <div class="card-meta">
+            <span>от 1 000 ₽ / м²</span>
+            <span class="card-arrow">↗</span>
+          </div>
+        </a>
+
+        <a href="service-ai.html" class="service-card reveal" data-cursor="ПОДРОБНЕЕ">
+          <div>
+            <div class="card-num">02 / Быстрый старт</div>
+            <h3 class="card-title">Экспресс AI-концепты</h3>
+            <p class="card-desc">
+              Быстрый поиск настроения, палитры и архитектурных решений до начала визуализации — удобно, когда нужно защитить идею клиенту за пару дней.
+            </p>
+          </div>
+          <div class="card-meta">
+            <span>1–3 дня</span>
+            <span class="card-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+	  
+	 <div class="services-footer-row reveal">
+    <a href="services.html" class="cta-link cta-secondary services-all-btn" data-cursor="ВСЕ УСЛУГИ">
+      <span>Все услуги</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+	
+    </section>
+
+    <!-- 04 ПРОЕКТЫ (макет 004.jpg — 2 формата просмотра) -->
+    <section id="cases" class="section">
+      <div class="reveal">
+        <div class="eyebrow">04 / Галерея работ</div>
+        <h2 class="display-heading">Проекты</h2>
+      </div>
+
+      <div class="formats-grid">
+        <!-- Иммерсивная галерея: переход пока отключён по ТЗ -->
+        <button type="button" class="format-card is-soon reveal" data-soon="true" data-cursor="СКОРО">
+          <div class="format-visual">
+            <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <radialGradient id="gal-spot" cx="50%" cy="32%" r="58%">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="rgba(12,12,16,0)"/>
+                </radialGradient>
+                <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#gal-spot)"/>
+              <!-- Перспектива виртуального зала -->
+              <path d="M0 0L170 96M640 0L470 96M0 360L170 256M640 360L470 256" stroke="rgba(244,243,240,0.18)" stroke-width="1"/>
+              <rect x="170" y="96" width="300" height="160" stroke="rgba(244,243,240,0.28)" stroke-width="1.2"/>
+              <!-- Световой конус над центральной картиной -->
+              <path d="M310 96L262 152H378L330 96Z" fill="url(#cone)"/>
+              <!-- Картины на стенах галереи -->
+              <rect x="274" y="138" width="92" height="68" rx="2" fill="rgba(244,243,240,0.05)" stroke="var(--accent)" stroke-width="1.3"/>
+              <rect x="284" y="148" width="72" height="48" stroke="rgba(244,243,240,0.22)" stroke-width="0.9"/>
+              <polygon points="56,112 128,136 128,236 56,262" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.34)" stroke-width="1.1"/>
+              <polygon points="584,112 512,136 512,236 584,262" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.34)" stroke-width="1.1"/>
+              <!-- Скамья в центре зала -->
+              <line x1="256" y1="286" x2="384" y2="286" stroke="rgba(244,243,240,0.45)" stroke-width="2"/>
+              <line x1="274" y1="286" x2="274" y2="306" stroke="rgba(244,243,240,0.28)" stroke-width="1.2"/>
+              <line x1="366" y1="286" x2="366" y2="306" stroke="rgba(244,243,240,0.28)" stroke-width="1.2"/>
+              <!-- Точка камеры 360° -->
+              <circle cx="320" cy="322" r="10" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1"/>
+              <circle cx="320" cy="322" r="2.5" fill="var(--accent)"/>
+            </svg>
+            <span class="format-badge">Скоро</span>
+          </div>
+          <div class="format-info">
+            <span class="format-title">Иммерсивная галерея</span>
+            <span class="format-arrow" style="opacity:0.45;">◌</span>
+          </div>
+        </button>
+
+        <!-- Классическое портфолио: переход на portfolio.html -->
+        <a href="portfolio.html" class="format-card reveal" data-cursor="ОТКРЫТЬ">
+          <div class="format-visual">
+            <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <radialGradient id="grid-glow" cx="50%" cy="50%" r="55%">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="rgba(12,12,16,0)"/>
+                </radialGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#grid-glow)"/>
+              <!-- Схематический каркас 4-колоночной сетки портфолио (как на video_1.mp4) -->
+              <rect x="64" y="42" width="512" height="276" rx="10" stroke="rgba(244,243,240,0.22)" stroke-width="1.1"/>
+              <line x1="64" y1="74" x2="576" y2="74" stroke="rgba(244,243,240,0.12)" stroke-width="1"/>
+              <line x1="88" y1="58" x2="148" y2="58" stroke="rgba(244,243,240,0.45)" stroke-width="2" stroke-linecap="round"/>
+              <line x1="472" y1="58" x2="552" y2="58" stroke="rgba(244,243,240,0.24)" stroke-width="1.4" stroke-dasharray="12 8"/>
+              <!-- 4 вертикальных превью-карточки (ряд 1) -->
+              <rect x="82" y="92" width="112" height="138" rx="3" fill="rgba(244,243,240,0.06)" stroke="rgba(244,243,240,0.28)"/>
+              <rect x="204" y="92" width="112" height="138" rx="3" fill="rgba(var(--accent-rgb),0.12)" stroke="var(--accent)" stroke-opacity="0.72"/>
+              <rect x="326" y="92" width="112" height="138" rx="3" fill="rgba(244,243,240,0.06)" stroke="rgba(244,243,240,0.28)"/>
+              <rect x="448" y="92" width="112" height="138" rx="3" fill="rgba(244,243,240,0.06)" stroke="rgba(244,243,240,0.28)"/>
+              <!-- Строки-названия по центру карточек -->
+              <line x1="112" y1="162" x2="164" y2="162" stroke="rgba(244,243,240,0.5)" stroke-width="1.6"/>
+              <line x1="234" y1="162" x2="286" y2="162" stroke="rgba(244,243,240,0.9)" stroke-width="1.6"/>
+              <line x1="356" y1="162" x2="408" y2="162" stroke="rgba(244,243,240,0.5)" stroke-width="1.6"/>
+              <line x1="478" y1="162" x2="530" y2="162" stroke="rgba(244,243,240,0.5)" stroke-width="1.6"/>
+              <!-- Второй ряд -->
+              <rect x="82" y="240" width="112" height="62" rx="3" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.18)"/>
+              <rect x="204" y="240" width="112" height="62" rx="3" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.18)"/>
+              <rect x="326" y="240" width="112" height="62" rx="3" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.18)"/>
+              <rect x="448" y="240" width="112" height="62" rx="3" fill="rgba(244,243,240,0.04)" stroke="rgba(244,243,240,0.18)"/>
+            </svg>
+          </div>
+          <div class="format-info">
+            <span class="format-title">Классическое портфолио</span>
+            <span class="format-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 05 КОНТАКТЫ + ФУТЕР (макет 005.jpg) -->
+    <section id="contact" class="section contact-section">
+      <div class="reveal">
+        <div class="eyebrow">05 / Начать проект</div>
+        <h2 class="display-heading" style="max-width: 780px;">
+          Напишите напрямую — без форм и лишних писем.
+        </h2>
+        <div class="contact-cta-row">
+          <a class="cta-link cta-primary" href="https://t.me/nineteen3dvis" target="_blank" rel="noopener" data-tg-link data-cursor="ОТКРЫТЬ">
+            <span>Написать в Telegram</span>
+            <span>↗</span>
+          </a>
+          <a class="cta-link cta-secondary" href="https://wa.me/994554676619" target="_blank" rel="noopener" data-wa-link data-cursor="ОТКРЫТЬ">
+            <span>WhatsApp</span>
+            <span>↗</span>
+          </a>
+        </div>
+        <p class="contact-note">
+          Работаем с дизайнерами и студиями по всему миру
+        </p>
+      </div>
+
+      <footer class="site-footer">
+        <span>© 2026 NINETEEN 3D TEAM</span>
+        <span>3D VISUALIZATION STUDIO</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 55.17px;
+        letter-spacing: .26em;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #fff;
+        font-family: Inter-Regular, Inter;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-6 {
+        fill: #23201f;
+      }
+
+      .cls-7 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-8 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-2 {
+        font-size: 126.9px;
+      }
+
+      .cls-9 {
+        stroke-width: 10px;
+      }
+
+      .cls-9, .cls-10 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-10 {
+        stroke-width: 2px;
+      }
+
+      .cls-11 {
+        letter-spacing: -.03em;
+      }
+    </style>
+  </defs>
+  <rect class="cls-6" x="-8.21" y="-2.48" width="1016.43" height="1016.43"/>
+  <g>
+    <g>
+      <text class="cls-2" transform="translate(203.38 727.19)"><tspan class="cls-8" x="0" y="0">NI</tspan><tspan class="cls-3" x="126.02" y="0">N</tspan><tspan class="cls-5" x="218.89" y="0">E</tspan><tspan class="cls-4" x="288.44" y="0">T</tspan><tspan class="cls-11" x="362.17" y="0">EE</tspan><tspan class="cls-7" x="507.61" y="0">N</tspan></text>
+      <text class="cls-1" transform="translate(341.31 820.1)"><tspan x="0" y="0">3D TEAM</tspan></text>
+      <line class="cls-10" x1="266.94" y1="800.07" x2="329.17" y2="800.07"/>
+      <line class="cls-10" x1="687.62" y1="800.07" x2="750.55" y2="800.07"/>
+    </g>
+    <polygon class="cls-9" points="309.58 190.88 346.05 154.41 668.44 154.41 704.91 190.88 704.91 513.27 668.44 549.73 346.05 549.73 309.58 513.27 309.58 190.88"/>
+    <polyline class="cls-9" points="679.05 271.07 656.71 271.07 517.16 513.69 496.18 513.69 357.23 271.07 335.32 271.07"/>
+    <polyline class="cls-9" points="335.63 433.57 357.06 433.57 494.89 189.6 517.79 189.6 656.45 433.57 679.05 433.57"/>
+    <line class="cls-9" x1="507.24" y1="261.34" x2="507.24" y2="443.18"/>
+  </g>
+</svg>

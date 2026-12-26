@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-3 {
+        font-size: 126.9px;
+      }
+
+      .cls-3, .cls-4 {
+        font-family: Inter-Regular, Inter;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: #23201f;
+      }
+
+      .cls-4 {
+        font-size: 55.17px;
+        letter-spacing: .26em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-7 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-8 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-9 {
+        fill: none;
+        stroke: #23201f;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-10 {
+        letter-spacing: -.03em;
+      }
+    </style>
+  </defs>
+  <text class="cls-3" transform="translate(197.48 731.36)"><tspan class="cls-8" x="0" y="0">NI</tspan><tspan class="cls-1" x="126.02" y="0">N</tspan><tspan class="cls-6" x="218.89" y="0">E</tspan><tspan class="cls-2" x="288.44" y="0">T</tspan><tspan class="cls-10" x="362.17" y="0">EE</tspan><tspan class="cls-7" x="507.61" y="0">N</tspan></text>
+  <text class="cls-4" transform="translate(335.41 824.28)"><tspan x="0" y="0">3D TEAM</tspan></text>
+  <g>
+    <path class="cls-5" d="M495.17,202.59l-87.87,153.92,87.76,153.4h11.59l87.85-153.32-87.76-153.99h-11.58ZM509.66,445.59h-16.64v-178.69h16.64v178.69Z"/>
+    <path class="cls-5" d="M662.54,158.58h-322.39l-36.47,36.47v322.39l36.47,36.47h322.39l36.47-36.47V195.05l-36.47-36.47ZM671.64,446.04h-26.14l-41.43-72.69-87.77,153.18h-30.89l-87.69-153.27-41.54,72.77h-25.13v-16.64h15.47l41.61-72.89-41.49-72.52h-15.6v-16.64h25.25l41.41,72.39,87.8-153.79h30.9l87.7,153.87,41.52-72.47h26.01v16.64h-16.36l-41.6,72.61,41.5,72.81h16.47v16.64Z"/>
+  </g>
+  <line class="cls-9" x1="261.04" y1="804.25" x2="323.28" y2="804.25"/>
+  <line class="cls-9" x1="681.73" y1="804.24" x2="744.65" y2="804.24"/>
+</svg>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#23201f" />
+  <title>Проект — NINETEEN 3D TEAM</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-theme="twilight" data-nav="cases" data-show-status="false">
+  <div class="inner-bg" aria-hidden="true"></div>
+  <div class="grain-layer" aria-hidden="true"></div>
+
+  <div id="shared-header"></div>
+
+  <main class="page-shell wide-shell">
+    <a href="portfolio.html" class="back-link" data-cursor="НАЗАД">← Все проекты</a>
+
+    <header class="project-header reveal">
+      <h1 id="proj-title">Проект</h1>
+      <div id="proj-meta" class="proj-meta"></div>
+      <p id="proj-desc" class="proj-desc"></p>
+    </header>
+
+    <section id="editorial-rows" class="editorial-rows" aria-label="Рендеры проекта"></section>
+
+    <nav class="project-nav-bar" aria-label="Навигация по кейсам">
+      <a id="proj-prev-link" href="portfolio.html" class="pill-btn" data-cursor="НАЗАД">← Предыдущий</a>
+      <a href="portfolio.html" class="pill-btn" data-cursor="СПИСОК">Все проекты</a>
+      <a id="proj-next-link" href="portfolio.html" class="pill-btn" data-cursor="ДАЛЕЕ">Следующий →</a>
+    </nav>
+
+    <footer class="site-footer" style="margin-top: 40px;">
+      <span>© 2026 NINETEEN 3D TEAM</span>
+      <span>3D VISUALIZATION STUDIO</span>
+    </footer>
+  </main>
+
+  <!-- Полноэкранный лайтбокс с увеличением (референс video_1.mp4 00:24–00:36) -->
+  <div id="zoom-lightbox" class="zoom-lightbox" role="dialog" aria-modal="true" aria-label="Просмотр рендера">
+    <div class="zlb-top">
+      <div id="zlb-counter" class="zlb-counter">1 / 1</div>
+      <div class="zlb-actions">
+        <button id="zlb-zoom-toggle" class="zlb-icon-btn" type="button" aria-label="Увеличить или уменьшить" data-cursor="ЗУМ">+</button>
+        <button id="zlb-close" class="zlb-icon-btn" type="button" aria-label="Закрыть просмотр" data-cursor="ЗАКРЫТЬ">×</button>
+      </div>
+    </div>
+
+    <div class="zlb-stage">
+      <button id="zlb-prev" class="zlb-arrow zlb-prev" type="button" aria-label="Предыдущий кадр" data-cursor="НАЗАД">‹</button>
+      <div id="zlb-media-wrap" class="zlb-media-wrap"></div>
+      <button id="zlb-next" class="zlb-arrow zlb-next" type="button" aria-label="Следующий кадр" data-cursor="ДАЛЕЕ">›</button>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
